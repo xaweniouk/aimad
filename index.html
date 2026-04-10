@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Test d'amour</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: #ffe6f0;
+    }
+    h1 {
+      color: #ff4d88;
+    }
+    button {
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #ff4d88;
+      color: white;
+    }
+    #no {
+      background-color: gray;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Wach 9AMAR ZWIN BS7 ?  ❤️</h1>
+
+<button id="yes" onclick="yesClick()">Ah ❤️</button>
+<button id="no" onclick="noClick()">La ❌</button>
+
+<h2 id="result"></h2>
+
+<script>
+let noCount = 0;
+
+function yesClick() {
+  document.getElementById("result").innerText = "HIHI TANTI ZWINA 🤭 ";
+}
+
+function noClick() {
+  noCount++;
+
+  if (noCount < 3) {
+    document.getElementById("result").innerText = "WAYLII ?";
+  } else if (noCount < 5) {
+    document.getElementById("result").innerText = "7LEFE BELAH 😳";
+  } else {
+    document.getElementById("result").innerText = "IWA SIR TE5RA MHM ANA 3NDI ZWIN ";
+  }
+}
+</script>
+
+</body>
+</html>
